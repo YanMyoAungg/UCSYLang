@@ -1,116 +1,74 @@
 # UCSYLang
 UCSY (Unified Computing Secrets for You)
 
-Master ေက်ာင္းသားဘ၀တံုးက ဘာနဲ. Thesis တင္သလဲဆုိေတာ့
-OOP ကို support လုပ္ၿပီး ေနာက္ထပ္ Design Pattern ေတြအတြက္ ေထာက္ပံ့ထားတဲ့
-Abstraction ေတြ Construct ေတြပါတဲ့ Programming Language တစ္ခုေပါ့
+Master ကျောင်းသားဘဝတုံးက ဘာနဲ. Thesis တင်သလဲဆိုတော့ OOP ကို support လုပ်ပြီး နောက်ထပ် Design Pattern တွေအတွက် ထောက်ပံ့ထားတဲ့ Abstraction တွေ Construct တွေပါတဲ့ Programming Language တစ်ခုပေါ့
 
-၂၀၀၉ မွာၿပီးပါတယ္။ သံုးႏွစ္ေလာက္ေတာ့ၾကာတယ္ထင္တယ္။
+၂၀၀၉ မှာပြီးပါတယ်။ သုံးနှစ်လောက်တော့ကြာတယ်ထင်တယ်။
 
-Thesis စာအုပ္ကုိဒီမွာသြားယူလို.ရပါတယ္
-https://www.dropbox.com/s/tq6f2lyathgatqn/MasterThesis.pdf?dl=0
+Thesis စာအုပ်ကိုဒီမှာသွားယူလို.ရပါတယ် <https://www.dropbox.com/s/tq6f2lyathgatqn/MasterThesis.pdf?dl=0>
 
-သူ.အတြက္ Compiler ေရးရတယ္ Java နဲ.ေပါ့
-(ဆရာမဂ်ီးတစ္ေယာက္က ေၿပာဖူးတယ္ Java ယူသံုးတယ္တဲ့ အံ့ေရာ
-ဟီး Compiler ကုိ programming language တစ္ခုနဲ. implement မလုပ္ပဲဘာနဲ.ေရးခ်င္လဲမသိ :P)
-ေနာက္ IDE သူ.ကိုလဲ Java နဲ.ေရးရတယ္
-ေနာက္ဆံုးတစ္ခုက Virtual Machine သူ.ကို C++ နဲ.ေရးတယ္
+သူ.အတွက် Compiler ရေးရတယ် Java နဲ.ပေါ့ (ဆရာမဂျီးတစ်ယောက်က ပြောဖူးတယ် Java ယူသုံးတယ်တဲ့ အံ့ရော ဟီး Compiler ကို programming language တစ်ခုနဲ. implement မလုပ်ပဲဘာနဲ.ရေးချင်လဲမသိ :P) နောက် IDE သူ.ကိုလဲ Java နဲ.ရေးရတယ် နောက်ဆုံးတစ်ခုက Virtual Machine သူ.ကို C++ နဲ.ရေးတယ်
 
-ဘာေကာင္းလဲဗ်ာ ဆုိေတာ့ ဘာေကာင္းတယ္ထင္သလဲ
-Java အတြက္က bytecode .class ဖုိင္ထြက္တယ္
-Java bytecode က instruction 200 ေက်ာ္ရိွတယ္
-ကြ်န္ေတာ့္ language က 110 ေက်ာ္ပဲရိွတယ္
-ခ်ံဳ.ထားတယ္။ ပိုေကာင္းတယ္လုိ.ဆုိခ်င္တာမဟုတ္ဘူး VM implementation ကိုေသးေအာင္ လုပ္ထားတာ။
+ဘာကောင်းလဲဗျာ ဆိုတော့ ဘာကောင်းတယ်ထင်သလဲ Java အတွက်က bytecode .class ဖိုင်ထွက်တယ် Java bytecode က instruction 200 ကျော်ရှိတယ် ကျွန်တော့် language က 110 ကျော်ပဲရှိတယ် ချုံ.ထားတယ်။ ပိုကောင်းတယ်လို.ဆိုချင်တာမဟုတ်ဘူး VM implementation ကိုသေးအောင် လုပ်ထားတာ။
 
-အဲ့ေတာ့ Virtual machine ေရးရတာသက္သာတယ္ေပါ့ဗ်ာဆုိခ်င္တာက Java VM (JVM) အတြက္ က C++ code line ၁၀ သိန္းရွိသဗ်
-ေမာင္သက္ခုိင္တုိ. မုိက္ခ်က္ က line 5000 ေက်ာ္နဲ.ၿပီးတယ္
+အဲ့တော့ Virtual machine ရေးရတာသက်သာတယ်ပေါ့ဗျာဆိုချင်တာက Java VM (JVM) အတွက် က C++ code line ၁၀ သိန်းရှိသဗျ မောင်သက်ခိုင်တို. မိုက်ချက် က line 5000 ကျော်နဲ.ပြီးတယ်
 
-Parser Generator ကုိေတာ့ JavaCC ကိုသံုးတယ္။ ဘာလုိ.ဒါေတြသံုးလဲဆုိေတာ့ modern compiler developement မွာအဲ့လိုသံုးတာပိုၿမန္တယ္။ Swift ဆုိ LLVM ဆုိတဲ့ framework ၾကီးကုိသံုးတယ္ သူ.မွာ code generation ကအစပါတယ္။ အဲ့ေတာ့သိပ္မရွုပ္ေတာ့ဘူးေပါ့။
+Parser Generator ကိုတော့ JavaCC ကိုသုံးတယ်။ ဘာလို.ဒါတွေသုံးလဲဆိုတော့ modern compiler developement မှာအဲ့လိုသုံးတာပိုမြန်တယ်။ Swift ဆို LLVM ဆိုတဲ့ framework ကြီးကိုသုံးတယ် သူ.မှာ code generation ကအစပါတယ်။ အဲ့တော့သိပ်မရှုပ်တော့ဘူးပေါ့။
 
-ဒါဆုိဘာလုိ.ခုနက framework ၾကီးေတြမသံုးလဲဆုိေတာ့့ parser generator ေလာက္သံုးတာေတာင္ ငါစကားႏြားရနဲ. မင္းက Java သံုးေရးထားတာ ဘာၿဖစ္တယ္ဆုိၿပီး code တလံုးမွမၾကည့္ပဲ ေၿပာသြားတဲ့သူရိွလုိ. အဲ့အကြက္ၾကိဳသိလုိ.။ ထားပါေလ ဒါေတြက တကယ္လုပ္ၿဖစ္ရင္ေတာ့ ကုိလုပ္မဲ့အလုပ္ပဲဂရုစုိက္ပါ ေဘးကလူေတြ ဂရုစိုက္ေနရင္ မၿပီးေတာ့ဘူး။
+ဒါဆိုဘာလို.ခုနက framework ကြီးတွေမသုံးလဲဆိုတော့ parser generator လောက်သုံးတာတောင် ငါစကားနွားရနဲ. မင်းက Java သုံးရေးထားတာ ဘာဖြစ်တယ်ဆိုပြီး code တလုံးမှမကြည့်ပဲ ပြောသွားတဲ့သူရှိလို. အဲ့အကွက်ကြိုသိလို.။ ထားပါလေ ဒါတွေက တကယ်လုပ်ဖြစ်ရင်တော့ ကိုလုပ်မဲ့အလုပ်ပဲဂရုစိုက်ပါ ဘေးကလူတွေ ဂရုစိုက်နေရင် မပြီးတော့ဘူး။
 
-အဲ့ေတာ့ဘာၿဖစ္လဲ ေက်ာင္းသားေတြေလ့လာရင္ နားလည္ရလြယ္ေအာင္ေပါ့ အဲလို design ထုတ္ထားတာ
-(ေၿပာေသးတယ္ ဆရာမဂ်ီးက မင္းကေတာ့ VM ကုိယ္တုိင္ေရးတယ္ေၿပာတာပဲတဲ့ Third Seminar တံုးကေပါ့ Code ေတာ့ သတၱိနည္းေလေတာ့ဖြင့္မစစ္ရဲရွာဘူး ထားေပေတာ့ စကားခ်ပ္ :P)
-Compiler ကေန source file .ucsy ကုိလက္ခံၿပီးေတာ့ compile လုပ္ရင္ .ucode ဆုိတာထြက္ပါတယ္
-universal code ေပါ့ (ucsy )သံုးလို. တရားစြဲမယ္ဆုိတဲ့ သူကပါေသး(ထားပါေတာ့ေလ)
+အဲ့တော့ဘာဖြစ်လဲ ကျောင်းသားတွေလေ့လာရင် နားလည်ရလွယ်အောင်ပေါ့ အဲလို design ထုတ်ထားတာ (ပြောသေးတယ် ဆရာမဂျီးက မင်းကတော့ VM ကိုယ်တိုင်ရေးတယ်ပြောတာပဲတဲ့ Third Seminar တုံးကပေါ့ Code တော့ သတ္တိနည်းလေတော့ဖွင့်မစစ်ရဲရှာဘူး ထားပေတော့ စကားချပ် :P) Compiler ကနေ source file .ucsy ကိုလက်ခံပြီးတော့ compile လုပ်ရင် .ucode ဆိုတာထွက်ပါတယ် universal code ပေါ့ (ucsy )သုံးလို. တရားစွဲမယ်ဆိုတဲ့ သူကပါသေး(ထားပါတော့လေ)
 
-Compile လုပ္ဖုိ.က 
-http://www.mediafire.com/file/l8c9n83dd8388k8/OOP5.rar
+Compile လုပ်ဖို.က <http://www.mediafire.com/file/l8c9n83dd8388k8/OOP5.rar>
 
-ဒီအေပၚကလင့္ကိုေဒါင္းၿပီး rar ေၿဖလုိက္ပါ
+ဒီအပေါ်ကလင့်ကိုဒေါင်းပြီး rar ဖြေလိုက်ပါ
 
-မဟုတ္ရင္ဒီ Github က code ေတြ download လုပ္လဲ ရပါတယ္။
+မဟုတ်ရင်ဒီ Github က code တွေ download လုပ်လဲ ရပါတယ်။
 
-JRE ေတာ့လိုပါတယ္ OOP5 ဆုိတဲ့ folder ထဲမွာ IDE.bat ကို run လုိက္ရင္ IDE တက္လာပါလိမ့္မယ္
-အဲဒီမွာ File Open ကေန HelloWorld.ucsy ကုိဖြင့္လုိက္ပါ. Build menu ကေန Compile ဆုိရင္
-HelloWorld.ucode ဆုိတာထုတ္ေပးပါလိမ့္မယ္
+JRE တော့လိုပါတယ် OOP5 ဆိုတဲ့ folder ထဲမှာ IDE.bat ကို run လိုက်ရင် IDE တက်လာပါလိမ့်မယ် အဲဒီမှာ File Open ကနေ HelloWorld.ucsy ကိုဖွင့်လိုက်ပါ. Build menu ကနေ Compile ဆိုရင် HelloWorld.ucode ဆိုတာထုတ်ပေးပါလိမ့်မယ်
 
-Command prompt ကေန UVMProject HelloWorld
-ဆုိတာကုိသံုးၿပီး run လို.ရပါၿပီ
+Command prompt ကနေ UVMProject HelloWorld ဆိုတာကိုသုံးပြီး run လို.ရပါပြီ
 
-Bytecode Listing ေတြကို html ဖုိင္နဲ.ၾကည့္ခ်င္ရင္ေတာ့
+Bytecode Listing တွေကို html ဖိုင်နဲ.ကြည့်ချင်ရင်တော့
 
-ucsydh HelloWorld
-ဆုိရင္ရပါၿပီ
+ucsydh HelloWorld ဆိုရင်ရပါပြီ
 
-Language syntax ကေတာ့ C/C++ family ေပမဲ့အကုန္တူတာေတာ့မဟုတ္ဘူးခင္ဗ်။
+Language syntax ကတော့ C/C++ family ပေမဲ့အကုန်တူတာတော့မဟုတ်ဘူးခင်ဗျ။
 
-HelloWorld နဲ.ပဲၿပလုိ. အဲ့ဒါပဲ run လုိ.ရတယ္ထင္ေနဦးမယ္ Object Oriented Programming ကို fully support လုပ္ပါတယ္။ Design pattern ေတြ create လုပ္ႏုိင္တဲ့ Construct အသစ္ေတြပါ ပါေသးတာေပါ့ဗ်ာ။စိတ္၀င္စားရင္ .ucsy ဆုိတဲ့ source code ေတြ လိုက္ဖြင့္ၾကည့္ေပါ့ဗ်ာ။
+HelloWorld နဲ.ပဲပြလို. အဲ့ဒါပဲ run လို.ရတယ်ထင်နေဦးမယ် Object Oriented Programming ကို fully support လုပ်ပါတယ်။ Design pattern တွေ create လုပ်နိုင်တဲ့ Construct အသစ်တွေပါ ပါသေးတာပေါ့ဗျာ။စိတ်ဝင်စားရင် .ucsy ဆိုတဲ့ source code တွေ လိုက်ဖွင့်ကြည့်ပေါ့ဗျာ။
 
-ေမ့လုိ. ucsy အရွည္က Unified Computing Secret for You လို.ေပးထားတာဗ်။
+မေ့လို. ucsy အရှည်က Unified Computing Secret for You လို.ပေးထားတာဗျ။
 
-FB ကေတာ့ post ေတြ update ၿဖစ္သဗ်။Master ေက်ာင္းသားဘ၀တံုးက ဘာနဲ. Thesis တင္သလဲဆုိေတာ့
-OOP ကို support လုပ္ၿပီး ေနာက္ထပ္ Design Pattern ေတြအတြက္ ေထာက္ပံ့ထားတဲ့
-Abstraction ေတြ Construct ေတြပါတဲ့ Programming Language တစ္ခုေပါ့
+FB ကတော့ post တွေ update ဖြစ်သဗျ။Master ကျောင်းသားဘဝတုံးက ဘာနဲ. Thesis တင်သလဲဆိုတော့ OOP ကို support လုပ်ပြီး နောက်ထပ် Design Pattern တွေအတွက် ထောက်ပံ့ထားတဲ့ Abstraction တွေ Construct တွေပါတဲ့ Programming Language တစ်ခုပေါ့
 
-၂၀၀၉ မွာၿပီးပါတယ္။ သံုးႏွစ္ေလာက္ေတာ့ၾကာတယ္ထင္တယ္။
+၂၀၀၉ မှာပြီးပါတယ်။ သုံးနှစ်လောက်တော့ကြာတယ်ထင်တယ်။
 
-သူ.အတြက္ Compiler ေရးရတယ္ Java နဲ.ေပါ့
-(ဆရာမဂ်ီးတစ္ေယာက္က ေၿပာဖူးတယ္ Java ယူသံုးတယ္တဲ့ အံ့ေရာ
-ဟီး Compiler ကုိ programming language တစ္ခုနဲ. implement မလုပ္ပဲဘာနဲ.ေရးခ်င္လဲမသိ :P)
-ေနာက္ IDE သူ.ကိုလဲ Java နဲ.ေရးရတယ္
-ေနာက္ဆံုးတစ္ခုက Virtual Machine သူ.ကို C++ နဲ.ေရးတယ္
+သူ.အတွက် Compiler ရေးရတယ် Java နဲ.ပေါ့ (ဆရာမဂျီးတစ်ယောက်က ပြောဖူးတယ် Java ယူသုံးတယ်တဲ့ အံ့ရော ဟီး Compiler ကို programming language တစ်ခုနဲ. implement မလုပ်ပဲဘာနဲ.ရေးချင်လဲမသိ :P) နောက် IDE သူ.ကိုလဲ Java နဲ.ရေးရတယ် နောက်ဆုံးတစ်ခုက Virtual Machine သူ.ကို C++ နဲ.ရေးတယ်
 
-ဘာေကာင္းလဲဗ်ာ ဆုိေတာ့ ဘာေကာင္းတယ္ထင္သလဲ
-Java အတြက္က bytecode .class ဖုိင္ထြက္တယ္
-Java bytecode က instruction 200 ေက်ာ္ရိွတယ္
-ကြ်န္ေတာ့္ language က 110 ေက်ာ္ပဲရိွတယ္
-ခ်ံဳ.ထားတယ္။ ပိုေကာင္းတယ္လုိ.ဆုိခ်င္တာမဟုတ္ဘူး VM implementation ကိုေသးေအာင္ လုပ္ထားတာ။
+ဘာကောင်းလဲဗျာ ဆိုတော့ ဘာကောင်းတယ်ထင်သလဲ Java အတွက်က bytecode .class ဖိုင်ထွက်တယ် Java bytecode က instruction 200 ကျော်ရှိတယ် ကျွန်တော့် language က 110 ကျော်ပဲရှိတယ် ချုံ.ထားတယ်။ ပိုကောင်းတယ်လို.ဆိုချင်တာမဟုတ်ဘူး VM implementation ကိုသေးအောင် လုပ်ထားတာ။
 
-အဲ့ေတာ့ Virtual machine ေရးရတာသက္သာတယ္ေပါ့ဗ်ာဆုိခ်င္တာက Java VM (JVM) အတြက္ က C++ code line ၁၀ သိန္းရွိသဗ်
-ေမာင္သက္ခုိင္တုိ. မုိက္ခ်က္ က line 5000 ေက်ာ္နဲ.ၿပီးတယ္
+အဲ့တော့ Virtual machine ရေးရတာသက်သာတယ်ပေါ့ဗျာဆိုချင်တာက Java VM (JVM) အတွက် က C++ code line ၁၀ သိန်းရှိသဗျ မောင်သက်ခိုင်တို. မိုက်ချက် က line 5000 ကျော်နဲ.ပြီးတယ်
 
-Parser Generator ကုိေတာ့ JavaCC ကိုသံုးတယ္။ ဘာလုိ.ဒါေတြသံုးလဲဆုိေတာ့ modern compiler developement မွာအဲ့လိုသံုးတာပိုၿမန္တယ္။ Swift ဆုိ LLVM ဆုိတဲ့ framework ၾကီးကုိသံုးတယ္ သူ.မွာ code generation ကအစပါတယ္။ အဲ့ေတာ့သိပ္မရွုပ္ေတာ့ဘူးေပါ့။
+Parser Generator ကိုတော့ JavaCC ကိုသုံးတယ်။ ဘာလို.ဒါတွေသုံးလဲဆိုတော့ modern compiler developement မှာအဲ့လိုသုံးတာပိုမြန်တယ်။ Swift ဆို LLVM ဆိုတဲ့ framework ကြီးကိုသုံးတယ် သူ.မှာ code generation ကအစပါတယ်။ အဲ့တော့သိပ်မရှုပ်တော့ဘူးပေါ့။
 
-ဒါဆုိဘာလုိ.ခုနက framework ၾကီးေတြမသံုးလဲဆုိေတာ့့ parser generator ေလာက္သံုးတာေတာင္ ငါစကားႏြားရနဲ. မင္းက Java သံုးေရးထားတာ ဘာၿဖစ္တယ္ဆုိၿပီး code တလံုးမွမၾကည့္ပဲ ေၿပာသြားတဲ့သူရိွလုိ. အဲ့အကြက္ၾကိဳသိလုိ.။ ထားပါေလ ဒါေတြက တကယ္လုပ္ၿဖစ္ရင္ေတာ့ ကုိလုပ္မဲ့အလုပ္ပဲဂရုစုိက္ပါ ေဘးကလူေတြ ဂရုစိုက္ေနရင္ မၿပီးေတာ့ဘူး။
+ဒါဆိုဘာလို.ခုနက framework ကြီးတွေမသုံးလဲဆိုတော့ parser generator လောက်သုံးတာတောင် ငါစကားနွားရနဲ. မင်းက Java သုံးရေးထားတာ ဘာဖြစ်တယ်ဆိုပြီး code တလုံးမှမကြည့်ပဲ ပြောသွားတဲ့သူရှိလို. အဲ့အကွက်ကြိုသိလို.။ ထားပါလေ ဒါတွေက တကယ်လုပ်ဖြစ်ရင်တော့ ကိုလုပ်မဲ့အလုပ်ပဲဂရုစိုက်ပါ ဘေးကလူတွေ ဂရုစိုက်နေရင် မပြီးတော့ဘူး။
 
-အဲ့ေတာ့ဘာၿဖစ္လဲ ေက်ာင္းသားေတြေလ့လာရင္ နားလည္ရလြယ္ေအာင္ေပါ့ အဲလို design ထုတ္ထားတာ
-(ေၿပာေသးတယ္ ဆရာမဂ်ီးက မင္းကေတာ့ VM ကုိယ္တုိင္ေရးတယ္ေၿပာတာပဲတဲ့ Third Seminar တံုးကေပါ့ Code ေတာ့ သတၱိနည္းေလေတာ့ဖြင့္မစစ္ရဲရွာဘူး ထားေပေတာ့ စကားခ်ပ္ :P)
-Compiler ကေန source file .ucsy ကုိလက္ခံၿပီးေတာ့ compile လုပ္ရင္ .ucode ဆုိတာထြက္ပါတယ္
-universal code ေပါ့ (ucsy )သံုးလို. တရားစြဲမယ္ဆုိတဲ့ သူကပါေသး(ထားပါေတာ့ေလ)
+အဲ့တော့ဘာဖြစ်လဲ ကျောင်းသားတွေလေ့လာရင် နားလည်ရလွယ်အောင်ပေါ့ အဲလို design ထုတ်ထားတာ (ပြောသေးတယ် ဆရာမဂျီးက မင်းကတော့ VM ကိုယ်တိုင်ရေးတယ်ပြောတာပဲတဲ့ Third Seminar တုံးကပေါ့ Code တော့ သတ္တိနည်းလေတော့ဖွင့်မစစ်ရဲရှာဘူး ထားပေတော့ စကားချပ် :P) Compiler ကနေ source file .ucsy ကိုလက်ခံပြီးတော့ compile လုပ်ရင် .ucode ဆိုတာထွက်ပါတယ် universal code ပေါ့ (ucsy )သုံးလို. တရားစွဲမယ်ဆိုတဲ့ သူကပါသေး(ထားပါတော့လေ)
 
-Compile လုပ္ဖုိ.က
-https://www.dropbox.com/s/yvqmwnl4xsdjgxl/OOP5.rar?dl=0
+Compile လုပ်ဖို.က <https://www.dropbox.com/s/yvqmwnl4xsdjgxl/OOP5.rar?dl=0>
 
-ဒီအေပၚကလင့္ကိုေဒါင္းၿပီး rar ေၿဖလုိက္ပါ
-JRE ေတာ့လိုပါတယ္ OOP5 ဆုိတဲ့ folder ထဲမွာ IDE.bat ကို run လုိက္ရင္ IDE တက္လာပါလိမ့္မယ္
-အဲဒီမွာ File Open ကေန HelloWorld.ucsy ကုိဖြင့္လုိက္ပါ. Build menu ကေန Compile ဆုိရင္
-HelloWorld.ucode ဆုိတာထုတ္ေပးပါလိမ့္မယ္
+ဒီအပေါ်ကလင့်ကိုဒေါင်းပြီး rar ဖြေလိုက်ပါ JRE တော့လိုပါတယ် OOP5 ဆိုတဲ့ folder ထဲမှာ IDE.bat ကို run လိုက်ရင် IDE တက်လာပါလိမ့်မယ် အဲဒီမှာ File Open ကနေ HelloWorld.ucsy ကိုဖွင့်လိုက်ပါ. Build menu ကနေ Compile ဆိုရင် HelloWorld.ucode ဆိုတာထုတ်ပေးပါလိမ့်မယ်
 
-Command prompt ကေန UVMProject HelloWorld
-ဆုိတာကုိသံုးၿပီး run လို.ရပါၿပီ
+Command prompt ကနေ UVMProject HelloWorld ဆိုတာကိုသုံးပြီး run လို.ရပါပြီ
 
-Bytecode Listing ေတြကို html ဖုိင္နဲ.ၾကည့္ခ်င္ရင္ေတာ့
+Bytecode Listing တွေကို html ဖိုင်နဲ.ကြည့်ချင်ရင်တော့
 
-ucsydh HelloWorld
-ဆုိရင္ရပါၿပီ
+ucsydh HelloWorld ဆိုရင်ရပါပြီ
 
-Language syntax ကေတာ့ C/C++ family ေပမဲ့အကုန္တူတာေတာ့မဟုတ္ဘူးခင္ဗ်။
+Language syntax ကတော့ C/C++ family ပေမဲ့အကုန်တူတာတော့မဟုတ်ဘူးခင်ဗျ။
 
-HelloWorld နဲ.ပဲၿပလုိ. အဲ့ဒါပဲ run လုိ.ရတယ္ထင္ေနဦးမယ္ Object Oriented Programming ကို fully support လုပ္ပါတယ္။ Design pattern ေတြ create လုပ္ႏုိင္တဲ့ Construct အသစ္ေတြပါ ပါေသးတာေပါ့ဗ်ာ။စိတ္၀င္စားရင္ .ucsy ဆုိတဲ့ source code ေတြ လိုက္ဖြင့္ၾကည့္ေပါ့ဗ်ာ။
+HelloWorld နဲ.ပဲပြလို. အဲ့ဒါပဲ run လို.ရတယ်ထင်နေဦးမယ် Object Oriented Programming ကို fully support လုပ်ပါတယ်။ Design pattern တွေ create လုပ်နိုင်တဲ့ Construct အသစ်တွေပါ ပါသေးတာပေါ့ဗျာ။စိတ်ဝင်စားရင် .ucsy ဆိုတဲ့ source code တွေ လိုက်ဖွင့်ကြည့်ပေါ့ဗျာ။
 
-ေမ့လုိ. ucsy အရွည္က Unified Computing Secret for You လို.ေပးထားတာဗ်။
-IDE ကေေန တန္း run လုိ.ေတာ့အဆင္မေၿပဘူးဗ်။
-keyword ေတြေၿပာင္းခ်င္ထဲ့ခ်င္ရင္ေတာ့ Config.xml ကိုၿပင္လုိက္တာနဲ. ကိုၾကိဳက္တဲ့ keyword ထဲ့လုိ.ရမယ္။ IDE ကသူ.ဟာသူနားလည္လိမ့္မယ္။ 
+မေ့လို. ucsy အရှည်က Unified Computing Secret for You လို.ပေးထားတာဗျ။ IDE ကနေ တန်း run လို.တော့အဆင်မပြေဘူးဗျ။ keyword တွေပြောင်းချင်ထဲ့ချင်ရင်တော့ Config.xml ကိုပြင်လိုက်တာနဲ. ကိုကြိုက်တဲ့ keyword ထဲ့လို.ရမယ်။ IDE ကသူ.ဟာသူနားလည်လိမ့်မယ်။
 
-Code ေတြက က ငယ္တုန္းက ေရးထားတာဆုိေတာ့ Structured က်က် မလုပ္ႏုိင္ခဲ့ဘူး။ နည္းနည္းေတာ့သည္းခံေပါ့ဗ်ာ။
+Code တွေက က ငယ်တုန်းက ရေးထားတာဆိုတော့ Structured ကျကျ မလုပ်နိုင်ခဲ့ဘူး။ နည်းနည်းတော့သည်းခံပေါ့ဗျာ။
